@@ -13,7 +13,7 @@ Typical trigger phrasing includes "explain this repo", "summarize this repo", an
 
 ## Adapter Workflow
 
-1. Read `/Users/dannyavrs/.agents/skills/github-readme-guide/SKILL.md`.
+1. Read `~/.agents/skills/github-readme-guide/SKILL.md`.
 2. Read any referenced files from `~/.agents/skills/github-readme-guide/references/` as needed.
 3. Follow the shared skill instructions for retrieval, Context7 usage, output shape, and failure handling.
 
