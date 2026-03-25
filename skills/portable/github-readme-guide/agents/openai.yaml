@@ -1,0 +1,6 @@
+interface:
+  display_name: "GitHub README Guide"
+  short_description: "Guide GitHub repos from README"
+  default_prompt: "Use $github-readme-guide to explain a public GitHub repo from its README."
+policy:
+  allow_implicit_invocation: true
